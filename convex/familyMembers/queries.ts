@@ -49,7 +49,7 @@ export const getFamilyMembersByFamilyId = query({
     }
     
     if(userDetails._id !== family.created_by){
-      throw new Error("User cannot access this family");
+      throw new Error("User cannot access this family ehh fine girl");
     }
 
     const familyMembers = await ctx.db.query('family_members').withIndex('by_familyId', (q) => q.eq('family_id', family._id)).collect()

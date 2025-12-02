@@ -1,7 +1,10 @@
 {
   "compilerOptions": {
+<<<<<<< HEAD
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+=======
+>>>>>>> 47b4833d091152e8dd30d4c76a1b237e2ef96bfd
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
@@ -13,7 +16,11 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
+<<<<<<< HEAD
     "jsx": "preserve",
+=======
+    "jsx": "react-jsx",
+>>>>>>> 47b4833d091152e8dd30d4c76a1b237e2ef96bfd
     "incremental": true,
     "plugins": [
       {
@@ -21,10 +28,24 @@
       }
     ],
     "paths": {
+<<<<<<< HEAD
       "@/*": ["./src/*"],
       "@/convex/*": ["./convex/*"],
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "src/app/api/auth/[auth0]/route.ts"],
+=======
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+>>>>>>> 47b4833d091152e8dd30d4c76a1b237e2ef96bfd
   "exclude": ["node_modules"]
 }
